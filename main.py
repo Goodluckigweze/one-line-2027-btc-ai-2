@@ -1,26 +1,22 @@
-#!/usr/bin/env python3
-"""Write the one-line 2027 Bitcoin-and-AI prediction to /output/entry.txt.
+"""One Line for 2027: Bitcoin and AI.
 
-The line is a single honest, checkable forecast: by Dec 31, 2027,
-AI agents hold 100,000 BTC in publicly disclosed treasuries, MARA's
-AI and HPC revenue passes a third of its total, and BTC still tops
-$300,000. Every claim in it is dated and numbered, so the end of
-2027 can prove it right or wrong.
+Prediction: 55%: By 31 Dec 2027, AI agents will curtail at least 100 MW of Texas Bitcoin mining load in a single ERCOT event, with no per-event human approval, and the miner will report it.
 """
 
 import os
 
 LINE = (
-    "By Dec 31, 2027, AI agents hold 100,000 BTC in publicly disclosed "
-    "treasuries, MARA earns a third of its revenue from AI and HPC, "
-    "and BTC tops $300,000."
+    "55%: By 31 Dec 2027, AI agents will curtail at least 100 MW of Texas "
+    "Bitcoin mining load in a single ERCOT event, with no per-event human "
+    "approval, and the miner will report it."
 )
 
 
-def main():
+def main() -> None:
     os.makedirs("/output", exist_ok=True)
-    with open("/output/entry.txt", "w", encoding="utf-8") as f:
-        f.write(LINE)
+    with open("/output/entry.txt", "w", encoding="ascii") as handle:
+        handle.write(LINE + "\n")
+    print(LINE)
 
 
 if __name__ == "__main__":
